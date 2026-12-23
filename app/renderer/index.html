@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaski</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand" aria-label="Chaski">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M12 10h40a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H30l-12 10v-10h-6a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z" class="logo-bubble"/>
+      <g class="logo-quipu"><path d="M20 22v16M28 22v12M36 22v18M44 22v10"/><circle cx="20" cy="30" r="2"/><circle cx="28" cy="28" r="2"/><circle cx="36" cy="33" r="2"/><circle cx="44" cy="27" r="2"/></g>
+    </svg>
+    <span class="wordmark">chas<b>ki</b></span>
+  </div>
+  <div id="status" class="pill" role="status"><span class="dot"></span><span id="status-text"></span></div>
+  <nav id="nav" class="nav"></nav>
+  <span id="badge-demo" class="tag tag-clay" hidden></span>
+  <span id="badge-draft" class="tag tag-warn" hidden></span>
+  <div class="spacer"></div>
+  <button id="btn-update" class="btn btn-clay" type="button" hidden></button>
+  <label class="ctl"><span id="lbl-lang"></span><select id="sel-lang"></select></label>
+  <label class="ctl"><span id="lbl-theme"></span><select id="sel-theme"></select></label>
+  <button id="btn-settings" class="btn btn-ghost" type="button"></button>
+  <button id="btn-folder" class="btn btn-ghost" type="button"></button>
+</header>
+
+<main id="view"></main>
+
+<footer class="foot"><span id="foot-privacy"></span></footer>
+
+<script src="i18n.js"></script>
+<script src="browse.js"></script>
+<script src="renderer.js"></script>
+</body>
+</html>

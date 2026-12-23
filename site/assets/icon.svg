@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="116" fill="#101514"/>
+  <!-- globo de chat -->
+  <circle cx="256" cy="240" r="150" fill="none" stroke="#25D366" stroke-width="34"/>
+  <path d="M132 356 L96 424 L184 392 Z" fill="#25D366" stroke="#25D366" stroke-width="22" stroke-linejoin="round"/>
+  <!-- quipu: cuerda superior, tres cuerdas colgantes y sus nudos -->
+  <g stroke="#D97757" stroke-width="15" stroke-linecap="round" fill="#D97757">
+    <path d="M186 196 H326" fill="none"/>
+    <path d="M206 196 V248 M256 196 V292 M306 196 V268" fill="none"/>
+    <circle cx="206" cy="262" r="17" stroke="none"/>
+    <circle cx="256" cy="306" r="17" stroke="none"/>
+    <circle cx="306" cy="282" r="17" stroke="none"/>
+    <circle cx="256" cy="244" r="11" stroke="none"/>
+  </g>
+</svg>

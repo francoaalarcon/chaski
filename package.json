@@ -1,0 +1,61 @@
+{
+  "name": "chaski",
+  "version": "0.9.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Chaski: read-only local WhatsApp archive for AI agents (Windows)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "app": "electron .",
+    "app:demo": "electron . --demo",
+    "icons": "node scripts/build-icons.mjs",
+    "dist": "electron-builder --win nsis",
+    "pack": "electron-builder --win --dir"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.0",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "electron": "^45.8.0",
+    "electron-builder": "^26.18.0"
+  },
+  "main": "app/main.js",
+  "author": "Chaski",
+  "build": {
+    "appId": "app.chaski.desktop",
+    "productName": "Chaski",
+    "executableName": "Chaski",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "app/**",
+      "src/**",
+      "assets/**",
+      "package.json",
+      "!app/dev-shots.js"
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "shortcutName": "Chaski",
+      "include": "build/installer.nsh",
+      "multiLanguageInstaller": true,
+      "displayLanguageSelector": true,
+      "installerLanguages": ["en_US", "es_ES", "pt_BR", "id_ID", "ar_SA", "ru_RU"]
+    }
+  }
+}

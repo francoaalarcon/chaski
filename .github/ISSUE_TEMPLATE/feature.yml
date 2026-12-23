@@ -1,0 +1,7 @@
+name: Feature request
+description: Propose a change before writing code
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: 'What do you want to do and why?' }
+    validations: { required: true }
